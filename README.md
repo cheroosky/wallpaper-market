@@ -9,3 +9,7 @@ wallpapers come from [motionbgs.com](https://motionbgs.com) and downloads land i
 run it with `./wallpaper-market` needs python with PySide6
 
 on nixos do `nix-build shell.nix -o python-env` then put the path to `python-env/bin/python3` in a file called `.python-path`
+
+not affiliated with motionbgs the wallpapers belong to whoever made them so check with them before u reuse one anywhere else
+
+MIT license for the code
